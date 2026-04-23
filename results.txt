@@ -1,0 +1,9 @@
+HOSTNAME                                 CLOUDFLARE      IP(s)          
+----------------------------------------------------------------------------------------------------
+cloudflare.com                           YES             104.16.133.229 (+1 more)
+www.google.com                           NO              142.251.152.119 (+7 more)
+stackoverflow.com                        NO              198.252.206.1
+github.com                               NO              140.82.121.3
+www.example.com                          YES             104.20.23.154 (+1 more)
+invalid-domain-12345.com                 ERROR           DNS lookup failed: lookup invalid-domain-12345.com: no such host
+reddit.com                               NO              151.101.129.140 (+3 more)

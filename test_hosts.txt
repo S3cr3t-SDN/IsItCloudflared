@@ -1,0 +1,8 @@
+# Test hosts file
+cloudflare.com
+https://www.example.com/path
+github.com
+stackoverflow.com
+www.google.com
+http://reddit.com
+invalid-domain-12345.com
